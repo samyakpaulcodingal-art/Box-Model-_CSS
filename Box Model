@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Project</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <h1>The CSS Box Model</h1>
+    
+    <div class="my-box">
+        This is the **Content** inside the box!
+    </div>
+    
+    <div class="second-box">
+        This box shows the space (Margin) left by the first box.
+    </div>
+
+</body>
+</html>
+/* Styling the main box to show all four parts */
+.my-box {
+    /* 1. Content (set by height/width) */
+    width: 250px; /* How wide the content area is */
+    height: 100px; /* How tall the content area is */
+    
+    /* Give the content area a background color so we can see it */
+    background-color: lightgreen; 
+    
+    /* 2. Padding (space between content and border) */
+    padding: 20px; /* Adds 20 pixels of space all around the content */
+    
+    /* 3. Border (the line around the padding) */
+    border: 5px solid darkblue; /* A 5-pixel thick, solid, dark blue line */
+    
+    /* 4. Margin (space outside the border) */
+    margin-bottom: 30px; /* Pushes the next element 30 pixels away */
+    margin-left: auto; /* Centers the box on the page */
+    margin-right: auto; /* Centers the box on the page */
+    
+    text-align: center;
+    line-height: 100px; /* Centers the text vertically inside the box */
+}
+
+/* Styling the second box to show the margin space */
+.second-box {
+    background-color: lightcoral;
+    width: 200px;
+    padding: 10px;
+    margin: 0 auto; /* Center this box too */
+    border: 1px solid red;
+    text-align: center;
+}
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+h1 {
+    color: navy;
+}
